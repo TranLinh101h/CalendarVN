@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "appTitle": "Vietnam Calendar",
+  "calendarTitle": "Calendar",
+  "settings": "Settings",
+  "language": "Language",
+  "english": "English",
+  "vietnamese": "Vietnamese",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "background": "Background",
+  "chooseBackground": "Choose image",
+  "removeBackground": "Remove background",
+  "showLunar": "Show lunar date",
+  "showHolidays": "Highlight holidays",
+  "selected": "Selected",
+  "today": "Today",
+  "holidays": "Holidays",
+  "noHolidays": "No holidays"
+}
+
