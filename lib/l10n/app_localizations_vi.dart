@@ -64,4 +64,37 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get noHolidays => 'Không có ngày lễ';
+
+  @override
+  String get importantDay => 'Quan trọng';
+
+  @override
+  String get markImportant => 'Đánh dấu quan trọng';
+
+  @override
+  String get notes => 'Ghi chú';
+
+  @override
+  String get noNotes => 'Chưa có ghi chú';
+
+  @override
+  String get addNote => 'Thêm ghi chú';
+
+  @override
+  String get noteHint => 'Nhập ghi chú...';
+
+  @override
+  String get save => 'Lưu';
+
+  @override
+  String get cancel => 'Hủy';
+
+  @override
+  String get pickYear => 'Chọn năm';
+
+  @override
+  String get pickMonth => 'Chọn tháng';
+
+  @override
+  String get tapToChoose => 'Chạm để chọn';
 }

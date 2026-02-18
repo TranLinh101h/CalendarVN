@@ -18,5 +18,16 @@
   "selected": "Đã chọn",
   "today": "Hôm nay",
   "holidays": "Ngày lễ",
-  "noHolidays": "Không có ngày lễ"
+  "noHolidays": "Không có ngày lễ",
+  "importantDay": "Quan trọng",
+  "markImportant": "Đánh dấu quan trọng",
+  "notes": "Ghi chú",
+  "noNotes": "Chưa có ghi chú",
+  "addNote": "Thêm ghi chú",
+  "noteHint": "Nhập ghi chú...",
+  "save": "Lưu",
+  "cancel": "Hủy",
+  "pickYear": "Chọn năm",
+  "pickMonth": "Chọn tháng",
+  "tapToChoose": "Chạm để chọn"
 }

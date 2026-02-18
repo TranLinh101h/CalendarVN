@@ -64,4 +64,37 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noHolidays => 'No holidays';
+
+  @override
+  String get importantDay => 'Important';
+
+  @override
+  String get markImportant => 'Mark important';
+
+  @override
+  String get notes => 'Notes';
+
+  @override
+  String get noNotes => 'No notes yet';
+
+  @override
+  String get addNote => 'Add note';
+
+  @override
+  String get noteHint => 'Write a note...';
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get pickYear => 'Choose year';
+
+  @override
+  String get pickMonth => 'Choose month';
+
+  @override
+  String get tapToChoose => 'Tap to choose';
 }

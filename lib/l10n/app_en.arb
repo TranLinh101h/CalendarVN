@@ -18,6 +18,16 @@
   "selected": "Selected",
   "today": "Today",
   "holidays": "Holidays",
-  "noHolidays": "No holidays"
+  "noHolidays": "No holidays",
+  "importantDay": "Important",
+  "markImportant": "Mark important",
+  "notes": "Notes",
+  "noNotes": "No notes yet",
+  "addNote": "Add note",
+  "noteHint": "Write a note...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "pickYear": "Choose year",
+  "pickMonth": "Choose month",
+  "tapToChoose": "Tap to choose"
 }
-

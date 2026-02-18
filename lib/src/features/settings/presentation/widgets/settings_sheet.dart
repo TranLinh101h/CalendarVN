@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:calendar_vn/l10n/app_localizations.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../di/providers.dart';
 import '../../domain/entities/app_locale.dart';
@@ -18,7 +19,7 @@ class SettingsSheet extends ConsumerWidget {
 
     return SafeArea(
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+        padding: EdgeInsets.fromLTRB(16.w, 12.h, 16.w, 16.h),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -39,9 +40,9 @@ class SettingsSheet extends ConsumerWidget {
                 ),
               ],
             ),
-            const SizedBox(height: 12),
+            SizedBox(height: 12.h),
             _SectionTitle(title: l10n.language),
-            const SizedBox(height: 8),
+            SizedBox(height: 8.h),
             SegmentedButton<AppLocale>(
               segments: [
                 ButtonSegment(
@@ -56,9 +57,9 @@ class SettingsSheet extends ConsumerWidget {
               selected: {settings.locale},
               onSelectionChanged: (value) => controller.setLocale(value.first),
             ),
-            const SizedBox(height: 16),
+            SizedBox(height: 16.h),
             _SectionTitle(title: l10n.theme),
-            const SizedBox(height: 8),
+            SizedBox(height: 8.h),
             SegmentedButton<AppThemeMode>(
               segments: [
                 ButtonSegment(
@@ -77,23 +78,23 @@ class SettingsSheet extends ConsumerWidget {
               selected: {settings.themeMode},
               onSelectionChanged: (value) => controller.setThemeMode(value.first),
             ),
-            const SizedBox(height: 16),
+            SizedBox(height: 16.h),
             SwitchListTile(
               value: settings.showLunar,
               onChanged: controller.setShowLunar,
               title: Text(l10n.showLunar),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.r)),
             ),
-            const SizedBox(height: 8),
+            SizedBox(height: 8.h),
             SwitchListTile(
               value: settings.showHolidays,
               onChanged: controller.setShowHolidays,
               title: Text(l10n.showHolidays),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.r)),
             ),
-            const SizedBox(height: 16),
+            SizedBox(height: 16.h),
             _SectionTitle(title: l10n.background),
-            const SizedBox(height: 8),
+            SizedBox(height: 8.h),
             Row(
               children: [
                 Expanded(
@@ -112,7 +113,7 @@ class SettingsSheet extends ConsumerWidget {
                     label: Text(l10n.chooseBackground),
                   ),
                 ),
-                const SizedBox(width: 12),
+                SizedBox(width: 12.w),
                 IconButton.filledTonal(
                   onPressed: settings.backgroundImagePath == null
                       ? null
@@ -123,7 +124,7 @@ class SettingsSheet extends ConsumerWidget {
               ],
             ),
             if (settings.backgroundImagePath != null) ...[
-              const SizedBox(height: 8),
+              SizedBox(height: 8.h),
               Align(
                 alignment: Alignment.centerLeft,
                 child: Text(

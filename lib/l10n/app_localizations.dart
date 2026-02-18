@@ -208,6 +208,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No holidays'**
   String get noHolidays;
+
+  /// No description provided for @importantDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Important'**
+  String get importantDay;
+
+  /// No description provided for @markImportant.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark important'**
+  String get markImportant;
+
+  /// No description provided for @notes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get notes;
+
+  /// No description provided for @noNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'No notes yet'**
+  String get noNotes;
+
+  /// No description provided for @addNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Add note'**
+  String get addNote;
+
+  /// No description provided for @noteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a note...'**
+  String get noteHint;
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @pickYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose year'**
+  String get pickYear;
+
+  /// No description provided for @pickMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose month'**
+  String get pickMonth;
+
+  /// No description provided for @tapToChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to choose'**
+  String get tapToChoose;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
