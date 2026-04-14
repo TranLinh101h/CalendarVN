@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f5",
+                    "surface-container-highest": "#e2e3df",
+                    "on-primary-fixed-variant": "#005312",
+                    "inverse-on-surface": "#f1f1ed",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e4",
+                    "outline-variant": "#bfcaba",
+                    "surface-container": "#eeeeea",
+                    "on-tertiary-fixed-variant": "#604100",
+                    "surface-container-low": "#f4f4f0",
+                    "secondary": "#b7004d",
+                    "on-primary-fixed": "#002204",
+                    "secondary-fixed": "#ffd9de",
+                    "inverse-primary": "#88d982",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#3f0016",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e2e3df",
+                    "tertiary-container": "#926500",
+                    "tertiary": "#734e00",
+                    "surface-tint": "#1b6d24",
+                    "primary-container": "#2e7d32",
+                    "on-tertiary-container": "#ffefda",
+                    "surface-bright": "#faf9f5",
+                    "inverse-surface": "#2f312e",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#40493d",
+                    "tertiary-fixed": "#ffdeac",
+                    "primary": "#0d631b",
+                    "on-primary-container": "#cbffc2",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#90003b",
+                    "background": "#faf9f5",
+                    "error": "#ba1a1a",
+                    "outline": "#707a6c",
+                    "surface-dim": "#dadad6",
+                    "secondary-fixed-dim": "#ffb2bf",
+                    "on-tertiary-fixed": "#281900",
+                    "on-secondary-container": "#fffbff",
+                    "primary-fixed-dim": "#88d982",
+                    "secondary-container": "#de2264",
+                    "on-background": "#1a1c1a",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1a",
+                    "tertiary-fixed-dim": "#ffba38"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Be Vietnam Pro"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-white/70 dark:bg-zinc-950/70 backdrop-blur-2xl fixed top-0 left-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">arrow_back</span>
+</button>
+<h1 class="font-['Be_Vietnam_Pro'] text-2xl font-bold tracking-tighter text-green-800 dark:text-green-400">Cài đặt</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">search</span>
+</button>
+</div>
+<div class="bg-zinc-100 dark:bg-zinc-900 h-px w-full"></div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-10">
+<!-- Preferences Section -->
+<section>
+<h2 class="font-headline text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-outline mb-6">Tùy chọn hệ thống</h2>
+<div class="space-y-4">
+<!-- Language Selector -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">translate</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Ngôn ngữ</p>
+<p class="text-xs text-on-surface-variant">Chọn ngôn ngữ hiển thị</p>
+</div>
+</div>
+<select class="bg-transparent border-none focus:ring-0 text-primary font-semibold text-sm cursor-pointer text-right appearance-none">
+<option>Tiếng Việt</option>
+<option>English</option>
+</select>
+</div>
+<!-- Theme Selector -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Chế độ hiển thị</p>
+<p class="text-xs text-on-surface-variant">Sáng, tối hoặc theo hệ thống</p>
+</div>
+</div>
+<div class="flex bg-surface-container-lowest p-1 rounded-full gap-1">
+<button class="px-3 py-1 rounded-full text-xs font-bold bg-primary text-on-primary">Light</button>
+<button class="px-3 py-1 rounded-full text-xs font-bold text-on-surface-variant hover:bg-surface-container">Dark</button>
+</div>
+</div>
+<!-- Notifications Toggle -->
+<div class="bg-surface-container rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Thông báo</p>
+<p class="text-xs text-on-surface-variant">Nhận nhắc nhở về các ngày lễ</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Seasonal Theme Section -->
+<section>
+<h2 class="font-headline text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-outline mb-6">Chủ đề mùa (Seasonal)</h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Spring -->
+<button class="relative aspect-[4/3] rounded-2xl overflow-hidden group border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="cherry blossoms blooming in spring with soft green foliage and bright morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz9i2Jm9zcY4wsCFW9KOoZscCtlzSNUjHrs662soir8jqS_9VFUMlWeNQ5w4E2JUCkaEwfW-6JmXUjhfE5DoAFjvV8lnxWVFh-BSKgrPKM_5wuye4i7e078dq8UObkkHhvQjIodPEsRRLSjJKikuibInzRN8ChGlh_iza3HiihnEhN6uXs05ho2uHC4RvYN3YluMkymUgD3vp__3dOzvH3s9W7uV84pMIeVg_W9fIpVyLCHy9Egyyg73QZ_hKbLmiVQMhSeGzoPqJn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="text-white font-bold text-sm">Mùa Xuân</span>
+</div>
+<div class="absolute top-2 right-2 bg-primary text-on-primary p-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</button>
+<!-- Summer -->
+<button class="relative aspect-[4/3] rounded-2xl overflow-hidden group hover:scale-[1.02] transition-transform">
+<img class="w-full h-full object-cover" data-alt="vibrant tropical beach with turquoise water and bright golden sunlight reflecting on waves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKASs0xHCAsyczSZeL3Xe_6Rsw6SetZkyrqSkxGPQPBkm-GykBrHeNUzdjemSzXt5PM2gi-jgTv3mMUitr2FBhog8KWhJLEKi57S4a5yrb53nY7E-lky0Iqloz26F3oSTSZRqnD3Tdg2koemNTHbt5DR5Zx_JU7jXhRDn3wd8UuLQR1fCTfyJfzGLKL5z7tGwtp75u2BvxxWrgPiKHHHv3ZdInF-eHj2TEnBLHfvi-IhEE_mnuO2ojPUdiw0xjEjHKrcJZhvzM-nE1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-sm">wb_sunny</span>
+<span class="text-white font-bold text-sm">Mùa Hạ</span>
+</div>
+</button>
+<!-- Autumn -->
+<button class="relative aspect-[4/3] rounded-2xl overflow-hidden group hover:scale-[1.02] transition-transform">
+<img class="w-full h-full object-cover" data-alt="forest landscape with trees covered in golden and orange autumn leaves at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeNi9IyTYTRzWA1gmsqKkVeezi69ps8CmzmVcZ-NE2iMkQyxDEswDRbdhv8TxJBRsaWKVAHyG58g6k8gv-aqpt0DmjNSbCaaoLd-MfCqJQeZSxGjIoK0hbx0pBCRsLTRaItrkBkjVeNnqCQ9egFQduWLCj81X8HrdDV4PAkgkjvNcmpb4r0Lb-_d0UUjg5q3DV1a_a4ZnR4ciIOrOSlyltTAaVP6kykJ_cnUGuRYirCXz8iYS_BsDqWLtr8-48TqKhZihhvCkBO6UU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-sm">energy_savings_leaf</span>
+<span class="text-white font-bold text-sm">Mùa Thu</span>
+</div>
+</button>
+<!-- Winter -->
+<button class="relative aspect-[4/3] rounded-2xl overflow-hidden group hover:scale-[1.02] transition-transform">
+<img class="w-full h-full object-cover" data-alt="snow-covered pine trees in a misty winter forest with cool blue shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC0iyLK9Dg-DSLqtbiQXLsuL5p7OolYia-5t43U4qYdUBlXAse6p1pUn48LCSWW36kLP6dby6wk2mRsGuI0cxuzom0FbT_h9VaNjOtIs1dl2DlF27rTxOIWyQejU4canP-q8K6RAT7pjgHMtrnGG8rTXnS8vx1iwGe77qSry7mc7ZLLHJ8k-feoaEE2qbst8a-v2iGS8QMXRYzYi7PB1ZpyZDqcMRlgvgevTSzXH5pIrfKJtsIkawH63u7fZfizSk66dkUjKZYqZRn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-sm">ac_unit</span>
+<span class="text-white font-bold text-sm">Mùa Đông</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Background Selection Section -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-headline text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-outline">Hình nền thư giãn</h2>
+<button class="text-xs font-bold text-primary">Xem tất cả</button>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2">
+<div class="flex-none w-24">
+<div class="aspect-[9/16] rounded-xl overflow-hidden bg-surface-container-high relative mb-2">
+<img class="w-full h-full object-cover" data-alt="minimalist vertical shot of misty pine trees in a mountain fog" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbwxsVFFuNgYYej9Swd9mFU6jjtjmyRCrtA3TmMAhKWHbyB9lv9bIXsO-w5qKngrc3R8e9b9U9iqHj_aBx-lf9yw2ZGXlLOJC_CMHbhnf80flWYRK9th0laL0xFuEXCtB_idugsn1RCoSFbBN60mJbZ3EUv8lYZvFLAE6kzMeZj9iNDcjiSsBPDRRcPXjpq972MxEL3moNhKMM9vhpb_G_hnj_XJaVZcEQ8OrSuuNSjTBEU9KQw7UbypGBPhy92nSo-IXVPS5v5QQ8"/>
+<div class="absolute inset-0 ring-2 ring-primary ring-inset rounded-xl"></div>
+</div>
+<p class="text-[10px] font-bold text-center uppercase tracking-tighter opacity-60">Sương mờ</p>
+</div>
+<div class="flex-none w-24">
+<div class="aspect-[9/16] rounded-xl overflow-hidden bg-surface-container-high relative mb-2">
+<img class="w-full h-full object-cover" data-alt="macro close-up of water droplets on a deep green leaf with shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKqLPwLeT-dLN_iVtjU5zs_mwVvwPiVqLO1TihJV8yCrjILfPIyi2dp7WHwxAjoYd-Nfb6CGEImzrucRHz3BRCCGQ2sVXmu0w2wpy-3ayLnD1T1CL6Bf_NhbFVLUL5kls5ByoXS7PhhH-kk0okKRZQirNCVB1k6FCHUGDdVtPD_mYmYo4CK5-MRkxwINlsY-QS2fMWzU_eH2UnR7_d-c3IjHzvvTQrQ-JeFNrC2CvUvKnLogIK8apR55K9fKt9c0tw6NDt7Ffq3PJV"/>
+</div>
+<p class="text-[10px] font-bold text-center uppercase tracking-tighter opacity-60">Giọt sương</p>
+</div>
+<div class="flex-none w-24">
+<div class="aspect-[9/16] rounded-xl overflow-hidden bg-surface-container-high relative mb-2">
+<img class="w-full h-full object-cover" data-alt="abstract artistic shot of sunlight filtering through lush green leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzTm8ifYpLHTe_U1K5QZt-H3Gwe5a43QDwGcm6FiIo8fZsFXZLI2Q8d85oT7SKJ0X_YCefJXbUJiWciY3TnitvsEFq3Oly7Qw6vgpaO_8xsNdUT6JTNP8Vhm3mZ5yRv-CWJWV-pkNds-ObBjZ9N4630HV0B3EMlN6qjiNZaOcT12XbCoFTgDdh6drW9p3i85qQFm6gwGCSyLjuwSPzSfHJuf_G8r05ZypB5xnh6G7CLFgsoZmcK-7818ky7TIs8Tv2k3EUf7U797OM"/>
+</div>
+<p class="text-[10px] font-bold text-center uppercase tracking-tighter opacity-60">Nắng hạ</p>
+</div>
+<div class="flex-none w-24">
+<div class="aspect-[9/16] rounded-xl overflow-hidden bg-surface-container-high relative mb-2">
+<img class="w-full h-full object-cover" data-alt="peaceful mountain stream flowing over smooth rocks in a dense forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWdGbxL3N5-h8aQpolUNaFwitCohh-hqiwJ8IWlm4riiTp8y1Up_YCWgYZNJEevMVvoxktBmqf9Gx2_QfhX0rxXqpqZ-I9SdJzBG9vP4ZqAAwRStRRT2-ntXc7CqOGQFaCliVbcyFDguvJ2SgzM0hzREYyrP8Gn5E6-zv5PqrI_M3nzerClrpdBb8JJnNKexeJrEeaFXg5DffSvktdIGCXIryQOZCtQ-eYOp2WRCPBwjquVap8TgwguMXyN_hdzxMLEfiqu6iSF1zT"/>
+</div>
+<p class="text-[10px] font-bold text-center uppercase tracking-tighter opacity-60">Suối nhỏ</p>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-surface-container-low rounded-3xl p-8 border border-outline-variant/10">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-4 rotate-3">
+<span class="material-symbols-outlined text-white text-3xl">calendar_today</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-1">Seasonal Observer</h3>
+<p class="text-xs text-on-surface-variant mb-6 tracking-widest uppercase">Phiên bản 2.4.0</p>
+<div class="w-full space-y-1">
+<button class="w-full py-3 px-4 flex justify-between items-center hover:bg-surface-container-high rounded-xl transition-colors">
+<span class="text-sm font-semibold">Chính sách bảo mật</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+<button class="w-full py-3 px-4 flex justify-between items-center hover:bg-surface-container-high rounded-xl transition-colors">
+<span class="text-sm font-semibold">Điều khoản sử dụng</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+<button class="w-full py-3 px-4 flex justify-between items-center hover:bg-surface-container-high rounded-xl transition-colors">
+<span class="text-sm font-semibold">Liên hệ hỗ trợ</span>
+<span class="material-symbols-outlined text-sm">mail</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-3 bg-white/70 dark:bg-zinc-950/70 backdrop-blur-2xl rounded-t-3xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 px-4 py-2 hover:text-green-700 dark:hover:text-green-300 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Lịch</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 px-4 py-2 hover:text-green-700 dark:hover:text-green-300 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Sự kiện</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-green-100/50 dark:bg-green-900/30 text-green-900 dark:text-green-100 rounded-full px-5 py-2 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Cài đặt</span>
+</a>
+</nav>
+</body></html>

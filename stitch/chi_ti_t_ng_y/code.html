@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f5",
+                    "surface-container-highest": "#e2e3df",
+                    "on-primary-fixed-variant": "#005312",
+                    "inverse-on-surface": "#f1f1ed",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e4",
+                    "outline-variant": "#bfcaba",
+                    "surface-container": "#eeeeea",
+                    "on-tertiary-fixed-variant": "#604100",
+                    "surface-container-low": "#f4f4f0",
+                    "secondary": "#b7004d",
+                    "on-primary-fixed": "#002204",
+                    "secondary-fixed": "#ffd9de",
+                    "inverse-primary": "#88d982",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#3f0016",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e2e3df",
+                    "tertiary-container": "#926500",
+                    "tertiary": "#734e00",
+                    "surface-tint": "#1b6d24",
+                    "primary-container": "#2e7d32",
+                    "on-tertiary-container": "#ffefda",
+                    "surface-bright": "#faf9f5",
+                    "inverse-surface": "#2f312e",
+                    "primary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#40493d",
+                    "tertiary-fixed": "#ffdeac",
+                    "primary": "#0d631b",
+                    "on-primary-container": "#cbffc2",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#90003b",
+                    "background": "#faf9f5",
+                    "error": "#ba1a1a",
+                    "outline": "#707a6c",
+                    "surface-dim": "#dadad6",
+                    "secondary-fixed-dim": "#ffb2bf",
+                    "on-tertiary-fixed": "#281900",
+                    "on-secondary-container": "#fffbff",
+                    "primary-fixed-dim": "#88d982",
+                    "secondary-container": "#de2264",
+                    "on-background": "#1a1c1a",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1a",
+                    "tertiary-fixed-dim": "#ffba38"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Be Vietnam Pro"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 12px 32px -4px rgba(26, 28, 26, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-white/70 backdrop-blur-2xl px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-green-800">arrow_back_ios_new</span>
+</button>
+<h1 class="font-headline text-2xl font-bold tracking-tighter text-green-800">Tháng 3, 2024</h1>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-green-800 hover:opacity-80 transition-opacity cursor-pointer">search</span>
+<span class="material-symbols-outlined text-green-800 hover:opacity-80 transition-opacity cursor-pointer">more_vert</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Hero Date Section: Asymmetrical Editorial Layout -->
+<section class="flex items-baseline gap-6 mt-4">
+<div class="relative">
+<span class="font-headline text-[8rem] leading-none font-bold tracking-tighter text-primary">10</span>
+<div class="absolute -top-2 -right-4 bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg">Chủ Nhật</div>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-3xl font-light tracking-widest text-on-surface-variant">LỊCH ÂM</span>
+<span class="font-headline text-5xl font-light text-primary">1/2</span>
+<span class="font-label text-[0.6875rem] font-semibold uppercase tracking-[0.15em] text-secondary mt-2">Mồng một đầu tháng</span>
+</div>
+</section>
+<!-- Ancestral Details Bento Grid -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Can Chi Card -->
+<div class="bg-surface-container-low p-5 rounded-2xl space-y-2 border-l-4 border-primary">
+<p class="font-label text-[0.6875rem] font-semibold uppercase tracking-widest text-on-surface-variant">Can Chi</p>
+<h3 class="font-headline text-xl font-semibold text-primary">Giáp Thìn</h3>
+<p class="text-xs text-on-surface-variant">Ngày Quý Mùi, Tháng Đinh Mão</p>
+</div>
+<!-- Solar Term Card -->
+<div class="bg-surface-container-low p-5 rounded-2xl space-y-2">
+<p class="font-label text-[0.6875rem] font-semibold uppercase tracking-widest text-on-surface-variant">Tiết Khí</p>
+<h3 class="font-headline text-xl font-semibold text-primary">Kinh Trập</h3>
+<p class="text-xs text-on-surface-variant">Sâu bọ tỉnh giấc</p>
+</div>
+<!-- Auspicious Hours Card -->
+<div class="col-span-2 bg-surface-container-high p-6 rounded-3xl space-y-4">
+<div class="flex items-center justify-between">
+<p class="font-label text-[0.6875rem] font-semibold uppercase tracking-widest text-on-surface-variant">Giờ Hoàng Đạo</p>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface-container-lowest rounded-full text-xs font-medium border border-outline-variant/20">Dần (3h-5h)</span>
+<span class="px-3 py-1.5 bg-surface-container-lowest rounded-full text-xs font-medium border border-outline-variant/20">Mão (5h-7h)</span>
+<span class="px-3 py-1.5 bg-surface-container-lowest rounded-full text-xs font-medium border border-outline-variant/20">Tỵ (9h-11h)</span>
+<span class="px-3 py-1.5 bg-surface-container-lowest rounded-full text-xs font-medium border border-outline-variant/20">Thân (15h-17h)</span>
+<span class="px-3 py-1.5 bg-surface-container-lowest rounded-full text-xs font-medium border border-outline-variant/20">Tuất (19h-21h)</span>
+</div>
+</div>
+</section>
+<!-- Events & Notes Section -->
+<section class="space-y-4">
+<h2 class="font-body text-xl font-semibold px-2">Ghi chú &amp; Sự kiện</h2>
+<div class="bg-surface-container-lowest editorial-shadow rounded-3xl p-6 space-y-6">
+<!-- Personal Note -->
+<div class="flex gap-4 group">
+<div class="w-1.5 h-12 bg-secondary rounded-full"></div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-lg">Họp gia đình lúc 18h</h4>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<p class="text-sm text-on-surface-variant">Ăn tối tại nhà nội, bàn việc giỗ tổ.</p>
+</div>
+</div>
+<!-- Empty State/Placeholder for New Notes -->
+<div class="pt-4 flex gap-4">
+<button class="flex-1 bg-gradient-to-br from-primary to-primary-container text-on-primary font-semibold py-4 rounded-2xl flex items-center justify-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+                        Thêm ghi chú
+                    </button>
+<button class="flex-1 bg-surface-container-highest text-on-surface font-semibold py-4 rounded-2xl flex items-center justify-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg">bookmark</span>
+                        Đánh dấu
+                    </button>
+</div>
+</div>
+</section>
+<!-- Seasonal Visual Accent -->
+<section class="relative h-48 rounded-3xl overflow-hidden mt-12">
+<img alt="Minimalist Zen garden with young green bamboo and soft morning sunlight on raked sand" class="w-full h-full object-cover" data-alt="close-up of vibrant green bamboo stalks in a tranquil zen garden with soft morning sunlight and bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVOVSC7JjCK6SUGst-Psj_1rnTSDQ3u-tlUMlfhMjt7-yUVRfWuL2XCSlAyxetk8AEjSvZoptRrAv1j8RdbGg3BwTpLDZsbjkzYxD2geop5uFUuSQ4i66kdejdAWAtv530_PPFb4GzAyOQir6eQEYof4eBX0ZE-JMRixr-EDEuEROT6B4dPOzaDKYOONwmGZYCvNWwwjjbTavaqBJh7AJSnDlirULhpSAHB5XEg4CYoUZVNRrv_ycEWbf400z0OrdJ-IMKfC6dR0Df"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex flex-col justify-end p-6">
+<span class="font-label text-[0.625rem] font-bold uppercase tracking-widest text-on-primary/80">Cảm hứng Xuân</span>
+<p class="text-white font-headline italic text-lg">Mùa xuân là Tết trồng cây, làm cho đất nước càng ngày càng xuân.</p>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (from Shared Components) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-3 bg-white/70 backdrop-blur-2xl rounded-t-3xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<div class="flex flex-col items-center justify-center bg-green-100/50 text-green-900 rounded-full px-5 py-2 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Lịch</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 px-4 py-2 hover:text-green-700 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Sự kiện</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 px-4 py-2 hover:text-green-700 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-semibold uppercase tracking-widest mt-1">Cài đặt</span>
+</div>
+</nav>
+</body></html>

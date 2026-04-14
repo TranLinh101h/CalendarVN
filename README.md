@@ -55,6 +55,49 @@ flutter run
 flutter test
 ```
 
+## CI/CD
+Dự án đã được cấu hình GitHub Actions theo hướng production-ready:
+
+- CI workflow: `.github/workflows/ci.yml`
+  - Trigger khi push vào `main`, `develop`, `release/**` và khi mở Pull Request.
+  - Chạy tuần tự: `flutter pub get` -> format check -> `flutter analyze` -> `flutter test --coverage`.
+  - Upload artifact coverage (`coverage/lcov.info`).
+
+- Android CD workflow: `.github/workflows/release-android.yml`
+  - Trigger tự động khi push tag dạng `v*` (ví dụ: `v1.0.0`).
+  - Có thể chạy tay bằng `workflow_dispatch` để build `apk`, `aab` hoặc cả hai.
+  - Khi là tag release, workflow sẽ bắt buộc có signing secrets để tạo build ký release.
+
+- Dependabot: `.github/dependabot.yml`
+  - Tự động tạo PR cập nhật dependencies cho `pub` và GitHub Actions hàng tuần.
+
+### Secrets cần cấu hình cho Android Release
+Thiết lập trong GitHub Repository Settings -> Secrets and variables -> Actions:
+
+- `ANDROID_KEYSTORE_BASE64`: file keystore đã encode base64
+- `ANDROID_KEYSTORE_PASSWORD`
+- `ANDROID_KEY_ALIAS`
+- `ANDROID_KEY_PASSWORD`
+
+Ví dụ encode keystore:
+
+```bash
+base64 -i android/app/upload-keystore.jks | pbcopy
+```
+
+### Cách phát hành bản Android
+
+1. Tăng version trong `pubspec.yaml`.
+2. Commit và push lên nhánh chính.
+3. Tạo tag release:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+4. Workflow sẽ build APK/AAB và tạo GitHub Release tự động.
+
 ## Localization (VI/EN)
 File `.arb`:
 - `lib/l10n/app_vi.arb`
